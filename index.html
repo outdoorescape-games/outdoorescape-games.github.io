@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>משחקים – Outdoor Escape</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; background: #f6efe4; color: #2a211b; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 20px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  p { color: #6b5d52; margin: 0 0 20px; line-height: 1.5; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  a.game { display: block; background: #fff; border: 1px solid #e2d6c4; border-radius: 12px; padding: 14px 16px; color: inherit; text-decoration: none; }
+  a.game:hover { border-color: #c2552d; }
+  a.game strong { display: block; font-size: 17px; }
+  a.game span { font-size: 13px; color: #6b5d52; }
+  footer { margin-top: 28px; font-size: 13px; }
+  footer a { color: #c2552d; }
+</style>
+</head>
+<body>
+<main>
+  <h1>משחקים</h1>
+  <p>משחקי בריחה שנבנו בסטודיו של Outdoor Escape.</p>
+  <ul id="games"><li>…</li></ul>
+  <footer><a href="https://outdoorescape.github.io/">Outdoor Escape</a> · <a href="https://outdoorescape.github.io/studio.html">הסטודיו</a></footer>
+</main>
+<script>
+fetch("games.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((games) => {
+    const list = document.getElementById("games");
+    list.textContent = "";
+    if (!games.length) list.innerHTML = "<li>עוד אין כאן משחקים.</li>";
+    for (const g of games) {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.className = "game";
+      a.href = `${encodeURIComponent(g.slug)}/`;
+      const title = document.createElement("strong");
+      title.textContent = g.title || g.slug;
+      title.dir = "auto";
+      const info = document.createElement("span");
+      const date = g.updated ? new Date(g.updated).toLocaleDateString("he-IL") : "";
+      info.textContent = [g.stations ? `${g.stations} תחנות` : "", date].filter(Boolean).join(" · ");
+      a.append(title, info);
+      li.append(a);
+      list.append(li);
+    }
+  })
+  .catch(() => (document.getElementById("games").innerHTML = "<li>לא הצלחנו לטעון את הרשימה.</li>"));
+</script>
+</body>
+</html>
