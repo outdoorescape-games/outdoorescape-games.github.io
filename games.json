@@ -1,5 +1,52 @@
 [
  {
+  "slug": "game-dvbasiii",
+  "title": "המפה האבודה",
+  "lang": "he",
+  "theme": "desert",
+  "badge": "משחק בשטח",
+  "lead": "משחק בריחה בשביל מדברי: ארבע תחנות: הטלפון בודק שהגעתם לעץ הנכון, ואחר כך שאתם מכוונים אותו לכיוונים הנכונים.",
+  "stations": 4,
+  "icons": [
+   "📡",
+   "♞",
+   "✉️",
+   "🔐"
+  ],
+  "kinds": [
+   {
+    "id": "codes",
+    "icon": "⋯",
+    "he": "קודים: מורס, ברייל, דגלים ועוד",
+    "en": "Codes: Morse, Braille, flags and more"
+   },
+   {
+    "id": "knight",
+    "icon": "♞",
+    "he": "מסלול הפרש",
+    "en": "Knight's path"
+   },
+   {
+    "id": "acrostic",
+    "icon": "✒",
+    "he": "מסר נסתר בטקסט",
+    "en": "Hidden message in a text"
+   },
+   {
+    "id": "lock-code",
+    "icon": "⚿",
+    "he": "מתשובה לקוד מנעול",
+    "en": "Answer to lock code"
+   }
+  ],
+  "locks": [
+   "digits"
+  ],
+  "organisers": false,
+  "created": "2026-12-20T14:06:14.302Z",
+  "updated": "2026-12-20T14:06:14.302Z"
+ },
+ {
   "slug": "game-yfq0y3oa",
   "title": "המפה האבודה",
   "lang": "he",
