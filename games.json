@@ -1,5 +1,48 @@
 [
  {
+  "slug": "game-kphsw6nc",
+  "title": "דוגמה: סוד השיטה",
+  "lang": "he",
+  "theme": "desert",
+  "badge": "",
+  "lead": "",
+  "stations": 3,
+  "icons": [
+   "🌀",
+   "🔎",
+   "🔐"
+  ],
+  "kinds": [
+   {
+    "id": "letter-maze",
+    "icon": "⌘",
+    "he": "מבוך אותיות",
+    "en": "Letter maze"
+   },
+   {
+    "id": "word-search",
+    "icon": "⌕",
+    "he": "תפזורת עם מסר",
+    "en": "Word search with a message"
+   },
+   {
+    "id": "lock-code",
+    "icon": "⚿",
+    "he": "מתשובה לקוד מנעול",
+    "en": "Answer to lock code"
+   }
+  ],
+  "locks": [
+   "digits"
+  ],
+  "phone": [],
+  "where": "",
+  "level": 2,
+  "organisers": false,
+  "created": "2026-12-20T16:23:19.759Z",
+  "updated": "2026-12-20T16:23:19.759Z"
+ },
+ {
   "slug": "game-dvbasiii",
   "title": "המפה האבודה",
   "lang": "he",
