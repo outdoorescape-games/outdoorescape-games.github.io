@@ -1,5 +1,70 @@
 [
  {
+  "slug": "game-budqk8yb",
+  "title": "צופן אבן החול",
+  "lang": "he",
+  "theme": "sandstone",
+  "badge": "משחק #01 · פארק תמנע",
+  "lead": "הרפתקת שטח משפחתית בפארק תמנע: לינה ליד האגם, יום של טיפוס טופרופ על מצוקי אבן החול, אותות מורס בחושך, וחידות שחמט, כדורגל ולוגיקה שפותחות ארבעה פאוצ'ים נעולים, אחד אחרי השני.",
+  "stations": 6,
+  "icons": [
+   "📖",
+   "🔦",
+   "⚽",
+   "♟️",
+   "🔐",
+   "🏆"
+  ],
+  "kinds": [
+   {
+    "id": "guidebook",
+    "icon": "📖",
+    "he": "שאלות מהמדריך",
+    "en": "Guidebook questions"
+   },
+   {
+    "id": "codes",
+    "icon": "⋯",
+    "he": "קודים: מורס, ברייל, דגלים ועוד",
+    "en": "Codes: Morse, Braille, flags and more"
+   },
+   {
+    "id": "football",
+    "icon": "⚽",
+    "he": "טבלת הליגה",
+    "en": "League table"
+   },
+   {
+    "id": "chess",
+    "icon": "♛",
+    "he": "מט במסע אחד",
+    "en": "Mate in one"
+   },
+   {
+    "id": "bulls",
+    "icon": "🐂",
+    "he": "בול פגיעה",
+    "en": "Bulls and cows"
+   },
+   {
+    "id": "note",
+    "icon": "✉",
+    "he": "כרטיס הודעה",
+    "en": "Message card"
+   }
+  ],
+  "locks": [
+   "digits",
+   "key"
+  ],
+  "phone": [],
+  "where": "outdoor",
+  "level": 2,
+  "organisers": false,
+  "created": "2026-12-21T11:00:30.675Z",
+  "updated": "2026-12-21T11:00:30.675Z"
+ },
+ {
   "slug": "game-npmpt1c4",
   "title": "צופן אבן החול",
   "lang": "he",
