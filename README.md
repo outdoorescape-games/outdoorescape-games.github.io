@@ -13,8 +13,8 @@ Each game has its own folder:
 
 `games.json` lists the published games, and `index.html` is the gallery:
 search, filters and sorting over that list (`gallery.js`, tested with
-`node gallery.test.mjs`). The gallery and the games' pages load nothing from
-the studio's site; they only link to it.
+`node gallery.test.mjs`). The gallery and the games' pages load no scripts
+from the studio's site: only its fonts and logo, and links to it.
 
 The games live on their own site, apart from the studio at
 outdoorescape.github.io, so a page here can't read anything the studio keeps
