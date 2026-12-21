@@ -60,9 +60,9 @@
   "phone": [],
   "where": "outdoor",
   "level": 2,
-  "organisers": false,
+  "organisers": true,
   "created": "2026-12-21T11:00:30.675Z",
-  "updated": "2026-12-21T18:02:52.779Z"
+  "updated": "2026-12-21T18:03:17.413Z"
  },
  {
   "slug": "game-npmpt1c4",
