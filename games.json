@@ -1,5 +1,63 @@
 [
  {
+  "slug": "an-afternoon-in-the-park-all-the-studio-can-do",
+  "title": "An afternoon in the park",
+  "lang": "en",
+  "theme": "north",
+  "badge": "Demo game · a local park",
+  "lead": "A small escape game for the park round the corner: football, chess and logic puzzles that open four locked boxes, one after the other.",
+  "stations": 5,
+  "icons": [
+   "📖",
+   "⚽",
+   "♟️",
+   "🔐",
+   "🏆"
+  ],
+  "kinds": [
+   {
+    "id": "guidebook",
+    "icon": "📖",
+    "he": "שאלות מהמדריך",
+    "en": "Guidebook questions"
+   },
+   {
+    "id": "football",
+    "icon": "⚽",
+    "he": "טבלת הליגה",
+    "en": "League table"
+   },
+   {
+    "id": "chess",
+    "icon": "♛",
+    "he": "מט במסע אחד",
+    "en": "Mate in one"
+   },
+   {
+    "id": "bulls",
+    "icon": "🐂",
+    "he": "בול פגיעה",
+    "en": "Bulls and cows"
+   },
+   {
+    "id": "note",
+    "icon": "✉",
+    "he": "כרטיס הודעה",
+    "en": "Message card"
+   }
+  ],
+  "locks": [
+   "digits",
+   "key"
+  ],
+  "phone": [],
+  "where": "outdoor",
+  "level": 2,
+  "organisers": true,
+  "created": "2026-12-22T11:03:53.524Z",
+  "updated": "2026-12-22T11:03:53.524Z"
+ },
+ {
   "slug": "game-z6ya8agn",
   "title": "האותיות האבודות",
   "lang": "he",
