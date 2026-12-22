@@ -1,5 +1,53 @@
 [
  {
+  "slug": "game-z6ya8agn",
+  "title": "האותיות האבודות",
+  "lang": "he",
+  "theme": "coast",
+  "badge": "סיור בעיר · עם הטלפון",
+  "lead": "משחק בריחה ברחובות, עם הטלפון ביד: כל חידה נפתחת כשמגיעים למקום שלה. שתי חידות נמצאות בטלפון, ושתיים תלויות ברחוב כרזות, ונקראות רק דרך המצלמה: עם מסכה שמגלה אותיות, ועם מסנן אדום שמעלים רעש.",
+  "stations": 4,
+  "icons": [
+   "🔣",
+   "📷",
+   "🕓",
+   "🔴"
+  ],
+  "kinds": [
+   {
+    "id": "symbols",
+    "icon": "⌗",
+    "he": "צופן סמלים",
+    "en": "Symbol cipher"
+   },
+   {
+    "id": "camera-grille",
+    "icon": "📷",
+    "he": "רשת דרך המצלמה",
+    "en": "Camera grille"
+   },
+   {
+    "id": "clocks",
+    "icon": "🕓",
+    "he": "קוד בשעונים",
+    "en": "Clock code"
+   },
+   {
+    "id": "red-filter",
+    "icon": "◐",
+    "he": "מסר מתחת למסנן אדום",
+    "en": "Red filter message"
+   }
+  ],
+  "locks": [],
+  "phone": [],
+  "where": "outdoor",
+  "level": 1,
+  "organisers": false,
+  "created": "2026-12-22T10:57:39.051Z",
+  "updated": "2026-12-22T10:57:39.051Z"
+ },
+ {
   "slug": "game-npmpt1c4",
   "title": "צופן אבן החול",
   "lang": "he",
