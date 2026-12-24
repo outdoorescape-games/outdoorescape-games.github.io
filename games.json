@@ -1,5 +1,112 @@
 [
  {
+  "slug": "20261225-timna13",
+  "title": "צופן אבן החול",
+  "lang": "he",
+  "theme": "sandstone",
+  "badge": "משחק #01 · פארק תמנע",
+  "lead": "הרפתקת שטח משפחתית בפארק תמנע: לינה ליד האגם, יום של טיפוס טופרופ על מצוקי אבן החול, אותות מורס בחושך, וחידות שחמט, כדורגל ולוגיקה שפותחות ארבעה פאוצ'ים נעולים, אחד אחרי השני.",
+  "stations": 12,
+  "icons": [
+   "📖",
+   "🔎",
+   "🔦",
+   "🎁",
+   "⚽",
+   "🔥",
+   "♞",
+   "◎",
+   "♟️",
+   "🔐",
+   "🌀",
+   "🏆"
+  ],
+  "kinds": [
+   {
+    "id": "guidebook",
+    "icon": "📖",
+    "he": "שאלות מהמדריך",
+    "en": "Guidebook questions"
+   },
+   {
+    "id": "word-search",
+    "icon": "⌕",
+    "he": "תפזורת עם מסר",
+    "en": "Word search with a message"
+   },
+   {
+    "id": "codes",
+    "icon": "⋯",
+    "he": "קודים: מורס, ברייל, דגלים ועוד",
+    "en": "Codes: Morse, Braille, flags and more"
+   },
+   {
+    "id": "symbols",
+    "icon": "⌗",
+    "he": "צופן סמלים",
+    "en": "Symbol cipher"
+   },
+   {
+    "id": "football",
+    "icon": "⚽",
+    "he": "טבלת הליגה",
+    "en": "League table"
+   },
+   {
+    "id": "matchstick",
+    "icon": "🔥",
+    "he": "משוואות גפרורים",
+    "en": "Matchstick equations"
+   },
+   {
+    "id": "knight",
+    "icon": "♞",
+    "he": "מסלול הפרש",
+    "en": "Knight's path"
+   },
+   {
+    "id": "wheel",
+    "icon": "◎",
+    "he": "גלגל צופן",
+    "en": "Cipher wheel"
+   },
+   {
+    "id": "chess",
+    "icon": "♛",
+    "he": "מט במסע אחד",
+    "en": "Mate in one"
+   },
+   {
+    "id": "bulls",
+    "icon": "🐂",
+    "he": "בול פגיעה",
+    "en": "Bulls and cows"
+   },
+   {
+    "id": "letter-maze",
+    "icon": "⌘",
+    "he": "מבוך אותיות",
+    "en": "Letter maze"
+   },
+   {
+    "id": "note",
+    "icon": "✉",
+    "he": "כרטיס הודעה",
+    "en": "Message card"
+   }
+  ],
+  "locks": [
+   "digits",
+   "key"
+  ],
+  "phone": [],
+  "where": "outdoor",
+  "level": 2,
+  "organisers": true,
+  "created": "2026-12-24T10:31:02.227Z",
+  "updated": "2026-12-24T10:31:02.227Z"
+ },
+ {
   "slug": "game-z6ya8agn",
   "title": "האותיות האבודות",
   "lang": "he",
