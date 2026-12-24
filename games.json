@@ -6,12 +6,12 @@
   "theme": "sandstone",
   "badge": "משחק #01 · פארק תמנע",
   "lead": "הרפתקת שטח משפחתית בפארק תמנע: לינה ליד האגם, יום של טיפוס טופרופ על מצוקי אבן החול, אותות מורס בחושך, וחידות שחמט, כדורגל ולוגיקה שפותחות ארבעה פאוצ'ים נעולים, אחד אחרי השני.",
-  "stations": 12,
+  "stations": 13,
   "icons": [
    "📖",
    "🔎",
-   "🔦",
    "🎁",
+   "🔦",
    "⚽",
    "🔥",
    "♞",
@@ -35,16 +35,16 @@
     "en": "Word search with a message"
    },
    {
-    "id": "codes",
-    "icon": "⋯",
-    "he": "קודים: מורס, ברייל, דגלים ועוד",
-    "en": "Codes: Morse, Braille, flags and more"
-   },
-   {
     "id": "symbols",
     "icon": "⌗",
     "he": "צופן סמלים",
     "en": "Symbol cipher"
+   },
+   {
+    "id": "codes",
+    "icon": "⋯",
+    "he": "קודים: מורס, ברייל, דגלים ועוד",
+    "en": "Codes: Morse, Braille, flags and more"
    },
    {
     "id": "football",
@@ -93,6 +93,12 @@
     "icon": "✉",
     "he": "כרטיס הודעה",
     "en": "Message card"
+   },
+   {
+    "id": "grille",
+    "icon": "▦",
+    "he": "צופן סורג",
+    "en": "Grille cipher"
    }
   ],
   "locks": [
@@ -104,7 +110,7 @@
   "level": 2,
   "organisers": true,
   "created": "2026-12-24T10:31:02.227Z",
-  "updated": "2026-12-24T10:31:02.227Z"
+  "updated": "2026-12-24T14:17:29.793Z"
  },
  {
   "slug": "game-z6ya8agn",
